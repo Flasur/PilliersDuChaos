@@ -6,16 +6,19 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/_/Scenes/Accueil.unity
+    guid: c4ee48c784213d3448c2a270e2c8ddf7
+  - enabled: 1
     path: Assets/_/Scenes/Lobby.unity
     guid: c90ca414f4eac954390f3cd17bc609a4
   - enabled: 1
-    path: Assets/_/Scenes/Tour1.unity
+    path: Assets/_/Scenes/Tour2.unity
     guid: 5e8430c603d949841bd39ae32a36270e
   - enabled: 1
-    path: Assets/_/Scenes/Tour2.unity
+    path: Assets/_/Scenes/Tour3.unity
     guid: e465da20dcd879648ae3ff27ddbfd662
   - enabled: 1
-    path: Assets/_/Scenes/Tour3.unity
+    path: Assets/_/Scenes/Tour1.unity
     guid: 11ce461c58d19cc4dbaf50e0531f6f40
   - enabled: 1
     path: Assets/_/Scenes/Victory.unity
