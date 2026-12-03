@@ -84,12 +84,12 @@
             {
                 "type": "UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
                 "key": "ShapeBuilder.LastSize.Cube",
-                "value": "{\"m_Value\":{\"x\":-2.197951316833496,\"y\":-0.28935787081718447,\"z\":7.614258766174316}}"
+                "value": "{\"m_Value\":{\"x\":1.4360250234603882,\"y\":0.12442918866872788,\"z\":-1.5804948806762696}}"
             },
             {
                 "type": "UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
                 "key": "ShapeBuilder.LastSize.Sphere",
-                "value": "{\"m_Value\":{\"x\":-3.842672348022461,\"y\":2.9074599742889406,\"z\":-3.9406442642211916}}"
+                "value": "{\"m_Value\":{\"x\":6.750000476837158,\"y\":8.390317916870118,\"z\":7.0}}"
             },
             {
                 "type": "UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
