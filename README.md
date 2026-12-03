@@ -1,6 +1,6 @@
 # Pillier du Chaos
 
-Jeu de parkours
+Jeu de parcours
 
 commandes : Wasd mouvement de base , Spacebar pour sauter
 
